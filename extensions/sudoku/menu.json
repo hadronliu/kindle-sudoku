@@ -1,0 +1,14 @@
+{
+	"items": [
+		{
+			"name": "Sudoku",
+			"priority": 0,
+			"items": [
+				{"name": "Play Sudoku", "priority": 1, "action": "./bin/sudoku.sh", "params": "auto", "exitmenu": true},
+				{"name": "Play (full-screen app mode)", "priority": 2, "action": "./bin/sudoku.sh", "params": "waf", "exitmenu": true},
+				{"name": "Play (in the Kindle browser)", "priority": 3, "action": "./bin/sudoku.sh", "params": "browser", "exitmenu": true},
+				{"name": "Stop / clean up", "priority": 4, "action": "./bin/sudoku.sh", "params": "stop", "exitmenu": false}
+			]
+		}
+	]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:kindle="http://kindle.amazon.com/ns/widget-extensions" id="com.kual.sudoku" version="1.0" viewmodes="application">
+	<name xml:lang="en">Sudoku</name>
+	<description xml:lang="en">Sudoku for Kindle</description>
+	<content src="index.html"/>
+	<feature name="http://kindle.amazon.com/apis" required="true">
+		<param name="appmgr" value="yes"/>
+		<param name="chrome" value="yes"/>
+	</feature>
+</widget>
